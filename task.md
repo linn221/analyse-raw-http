@@ -1,0 +1,4 @@
+the tool will be runned with no arguments, and it will read the raw files of ./raw directory, parse each of them(files with the same counter 1.res.txt, 1.req.txt, 1.html) to HttpVisit, after parsing all of them, process the Result, gathering all the urls, queries, form_data, JSON body, unusal headers.
+then, create index.html that will display the result, using Vue.js, the page will list all the queries, formdata, JSON body, clicking on one of them will go the page, listing each of the Findings, clicking on a finding will go the page displaying the HttpVisit data, which will also have links to go the raw request/response and file. also, add a form to Save notes (that do nothing for now, but it would in later)
+i am using Vue.js because i want the tool to generate JSON data at the start, simply browsing the index.html will show all the information.
+basically, the program will create a huge index html page that will contains all the information.

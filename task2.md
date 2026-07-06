@@ -1,0 +1,3 @@
+on the HttpVisit page, insert a button for copying the HttpVisit, specifically for an Obsidian note. The copied text will contain all the information of the HttpVisit, you may store them as Obsidian properties or something that makes sense.
+add a sitemap.html page, that is a table, on the first column we have the url string, the second column, the raw request file, next raw response file and raw asset file. order by the first column, the url string. keep in mind that one url string will have many HttpVisit records, so the first column will be long.
+write the Vue.js code in typescript, i will just use cli to compile ts to js, so no node_modules required, you just have to write code in index.ts
